@@ -1,0 +1,54 @@
+/* Portfolio styles: colours and fonts are set once in :root below */
+:root{--paper:#F2F5F7;--ink:#14222C;--muted:#52616B;--line:#C9D3DA;--accent:#1D5FD1;--soft:#E3ECFB;
+--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--text:"Source Sans 3","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--text)}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+nav{padding:18px 0;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:22px;flex-wrap:wrap;align-items:baseline}
+nav strong{font:700 17px var(--display);margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+nav a:hover{color:var(--accent)}
+.hero{padding:56px 0 40px;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px;background-position:-1px -1px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1fr 168px;gap:32px;align-items:center}
+.hero h1{font:800 clamp(40px,7vw,68px)/1 var(--display);margin:0 0 14px;letter-spacing:-.02em}
+.role{font:500 20px/1.4 var(--display);margin:0 0 14px}
+.lead{max-width:56ch;margin:0 0 22px;background:var(--paper);display:inline-block;padding:2px 0}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 18px;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;background:var(--paper)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.photo{width:168px;height:168px;border-radius:50%;object-fit:cover;border:4px solid var(--paper);box-shadow:0 0 0 2px var(--ink)}
+.scope{margin:36px 0 0;grid-column:1/-1;background:var(--paper);border:2px solid var(--ink);padding:10px 14px 6px}
+.scope svg{display:block;width:100%;height:auto}
+.scope figcaption{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--muted);flex-wrap:wrap}
+.scope .grid{stroke:var(--line);stroke-width:1}
+.scope .axis{stroke:var(--ink);stroke-width:1}
+.scope .wave{fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+section .wrap{display:grid;grid-template-columns:170px 1fr;gap:12px 32px}
+h2{font:700 22px/1.2 var(--display);margin:0}
+.body>*:first-child{margin-top:0}
+p{margin:0 0 14px}
+.proj{padding:0 0 22px;margin:0 0 22px;border-bottom:1px dashed var(--line)}
+.proj:last-child{border:0;margin:0;padding:0}
+.proj h3{font:700 19px/1.3 var(--display);margin:0 0 4px}
+.status{display:inline-block;font-size:14px;font-weight:600;background:var(--soft);color:var(--accent);padding:1px 9px;margin:0 0 8px}
+.proj ul,.plain{margin:8px 0 0;padding-left:20px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:12px 0 0;list-style:none}
+.tags li{border:1px solid var(--line);background:#fff;padding:0 9px;font-size:14px}
+dl{margin:0}
+dt{font-weight:600}
+dd{margin:0 0 12px;color:var(--muted)}
+.row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.when{color:var(--muted);font-size:15px}
+footer{padding:28px 0 40px;color:var(--muted);font-size:15px}
+@media(max-width:720px){
+ .hero .wrap{grid-template-columns:1fr}.photo{order:-1;width:120px;height:120px}
+ section .wrap{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.link{margin-top:12px}
